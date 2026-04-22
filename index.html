@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dariu Design Portfolio</title>
+    <meta
+      name="description"
+      content="A polished product design and senior design portfolio for internships, capstone projects, prototypes, and research-driven work."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Portfolio home">
+        <span class="brand-mark">D</span>
+        <span>Dariu Design</span>
+      </a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero-studio.png"
+          alt="Design studio desk with sketches, prototype materials, tools, and interface mockups"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Product Design • UX Research • Prototyping</p>
+          <h1 id="hero-title">Dariu Design Portfolio</h1>
+          <p class="hero-copy">
+            Senior design and internship-ready case studies showing how I move
+            from messy problems to tested, buildable product decisions.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#projects">
+              <span aria-hidden="true">↓</span>
+              View projects
+            </a>
+            <a class="button secondary" href="#contact">
+              <span aria-hidden="true">✉</span>
+              Contact
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Portfolio snapshot">
+        <div class="intro-grid">
+          <div>
+            <p class="section-kicker">Snapshot</p>
+            <h2>Designed for reviewers who need the signal fast.</h2>
+          </div>
+          <p>
+            Each project is framed around the brief, your role, constraints,
+            process, and outcome so senior design teams can quickly understand
+            how you think, collaborate, and execute.
+          </p>
+          <dl class="metrics" aria-label="Portfolio highlights">
+            <div>
+              <dt>4</dt>
+              <dd>Featured projects</dd>
+            </div>
+            <div>
+              <dt>End-to-end</dt>
+              <dd>Research to prototype</dd>
+            </div>
+            <div>
+              <dt>Ready</dt>
+              <dd>For resume projects</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="projects-title">Projects from my resume</h2>
+          <p>
+            Use these cards for your strongest senior design, product, UX,
+            engineering, or internship projects. The content lives in
+            <code>script.js</code> for quick editing.
+          </p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section class="case-study-band" aria-labelledby="case-title">
+        <div class="case-layout">
+          <div>
+            <p class="section-kicker">Featured Case Study</p>
+            <h2 id="case-title">Human-centered decisions, technical clarity.</h2>
+          </div>
+          <div class="case-panel">
+            <div class="case-visual" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div>
+              <h3>What reviewers can scan</h3>
+              <ul class="check-list">
+                <li>Problem statement and success criteria</li>
+                <li>Your specific contribution and tradeoffs</li>
+                <li>Research, iteration, prototype, and testing evidence</li>
+                <li>Measured outcome or clear next step</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="section-heading">
+          <p class="section-kicker">Process</p>
+          <h2 id="process-title">How I approach design work</h2>
+        </div>
+        <div class="process-grid">
+          <article>
+            <span>01</span>
+            <h3>Frame</h3>
+            <p>Define the user, system, constraint, and decision that actually matter.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Explore</h3>
+            <p>Map alternatives, sketch flows, prototype quickly, and compare tradeoffs.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Validate</h3>
+            <p>Test with users or stakeholders, then refine against evidence.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Deliver</h3>
+            <p>Package the design so engineering, product, and reviewers can act on it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="skills-layout">
+          <div>
+            <p class="section-kicker">Capabilities</p>
+            <h2 id="skills-title">Tools and strengths</h2>
+            <p>
+              A concise view of the methods and tools you can tailor for
+              specific internship applications or design team roles.
+            </p>
+          </div>
+          <div class="skill-groups" id="skill-groups"></div>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contact" aria-labelledby="contact-title">
+        <div class="contact-content">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Let’s talk about the work.</h2>
+          <p>
+            Replace these links with your email, LinkedIn, GitHub, resume PDF,
+            or portfolio submission links.
+          </p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:your.email@example.com">
+              <span aria-hidden="true">✉</span>
+              Email
+            </a>
+            <a class="button secondary" href="#" aria-label="LinkedIn profile">
+              <span aria-hidden="true">in</span>
+              LinkedIn
+            </a>
+            <a class="button secondary" href="#" aria-label="Resume PDF">
+              <span aria-hidden="true">▣</span>
+              Resume
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Dariu Design Portfolio</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
