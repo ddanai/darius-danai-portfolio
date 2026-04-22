@@ -308,6 +308,10 @@ p {
   box-shadow: 0 14px 36px rgba(21, 23, 25, 0.08);
 }
 
+.project-card.with-photo {
+  grid-column: span 2;
+}
+
 .project-thumb {
   position: relative;
   min-height: 220px;
@@ -316,8 +320,6 @@ p {
   padding: 1rem;
   overflow: hidden;
   color: var(--white);
-  background-position: center;
-  background-size: cover;
 }
 
 .project-thumb::before,
@@ -333,12 +335,7 @@ p {
 }
 
 .project-thumb.has-image::before {
-  inset: 0;
-  width: auto;
-  height: auto;
-  border: 0;
-  border-radius: 0;
-  background: linear-gradient(0deg, rgba(21, 23, 25, 0.62), rgba(21, 23, 25, 0) 48%);
+  display: none;
 }
 
 .project-thumb.has-image::after {
@@ -346,11 +343,19 @@ p {
 }
 
 .project-thumb.has-image {
-  min-height: 300px;
-  background-color: #181a1d;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
+  min-height: 0;
+  display: block;
+  padding: clamp(0.6rem, 2vw, 1rem);
+  background: #f2efe5;
+}
+
+.project-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 6px;
 }
 
 .project-thumb::after {
@@ -376,7 +381,9 @@ p {
 }
 
 .project-label {
-  position: relative;
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
   z-index: 1;
   width: fit-content;
   border-radius: 999px;

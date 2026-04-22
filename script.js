@@ -121,13 +121,13 @@ const experienceList = document.querySelector("#experience-list");
 projectGrid.innerHTML = projects
   .map(
     (project) => `
-      <article class="project-card">
-        <div
-          class="project-thumb ${project.category} ${project.image ? "has-image" : ""}"
-          ${project.image ? `style="background-image: url('${project.image}')"` : ""}
-          role="img"
-          aria-label="${project.imageAlt || `${project.title} project visual`}"
-        >
+      <article class="project-card ${project.image ? "with-photo" : ""}">
+        <div class="project-thumb ${project.category} ${project.image ? "has-image" : ""}">
+          ${
+            project.image
+              ? `<img class="project-photo" src="${project.image}" alt="${project.imageAlt || `${project.title} project visual`}" loading="lazy" />`
+              : ""
+          }
           <span class="project-label">${project.type}</span>
         </div>
         <div class="project-body">
