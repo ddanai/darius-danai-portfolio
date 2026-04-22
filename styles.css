@@ -265,7 +265,8 @@ p {
 .metrics div,
 .project-card,
 .process article,
-.skill-group {
+.skill-group,
+.resume-list article {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--white);
@@ -315,6 +316,8 @@ p {
   padding: 1rem;
   overflow: hidden;
   color: var(--white);
+  background-position: center;
+  background-size: cover;
 }
 
 .project-thumb::before,
@@ -327,6 +330,27 @@ p {
   border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.16);
+}
+
+.project-thumb.has-image::before {
+  inset: 0;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(0deg, rgba(21, 23, 25, 0.62), rgba(21, 23, 25, 0) 48%);
+}
+
+.project-thumb.has-image::after {
+  display: none;
+}
+
+.project-thumb.has-image {
+  min-height: 300px;
+  background-color: #181a1d;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
 }
 
 .project-thumb::after {
@@ -364,6 +388,23 @@ p {
 
 .project-body {
   padding: 1.25rem;
+}
+
+.project-meta {
+  margin-bottom: 0.8rem;
+  color: var(--red);
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.detail-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 .tag-row {
@@ -439,22 +480,74 @@ p {
 }
 
 .check-list li::before {
-  content: "✓";
+  content: "+";
   position: absolute;
   left: 0;
   color: var(--yellow);
   font-weight: 900;
 }
 
-.process-grid {
+.process-grid,
+.resume-list {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
 }
 
+.resume-list {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.resume-list p {
+  margin-bottom: 0;
+}
+
 .process article,
-.skill-group {
+.skill-group,
+.resume-list article {
   padding: 1.2rem;
+}
+
+.education-band {
+  background: var(--teal-dark);
+  color: var(--white);
+  padding: clamp(4rem, 8vw, 5.5rem) 0;
+}
+
+.education-layout {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.education-layout h2 {
+  color: var(--white);
+}
+
+.education-layout p {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.education-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.education-stats span {
+  display: grid;
+  min-height: 8rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  font-weight: 900;
+  text-align: center;
 }
 
 .process span {
@@ -537,12 +630,14 @@ p {
   .intro-grid,
   .case-layout,
   .case-panel,
-  .skills-layout {
+  .skills-layout,
+  .education-layout {
     grid-template-columns: 1fr;
   }
 
   .project-grid,
   .process-grid,
+  .resume-list,
   .skill-groups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -584,6 +679,8 @@ p {
   .metrics,
   .project-grid,
   .process-grid,
+  .resume-list,
+  .education-stats,
   .skill-groups {
     grid-template-columns: 1fr;
   }

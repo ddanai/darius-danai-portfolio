@@ -1,75 +1,142 @@
 const projects = [
   {
-    title: "Senior Design Capstone",
-    type: "Product System",
+    title: "Fire Extinguisher Rover",
+    type: "Targeting & Control Systems Lead",
     category: "product",
+    meta: "January 2026 - Current | Irvine, CA",
     summary:
-      "End-to-end product concept that turns a real user problem into requirements, prototypes, validation plans, and a final design package.",
-    role: "Role: research, concept development, prototyping, presentation",
-    tags: ["User research", "CAD/prototype", "Testing", "Design review"],
+      "Robotic rover capable of hitting targets with a water turret from over 30 inches away.",
+    bullets: [
+      "Led development of targeting systems by selecting, prototyping, and integrating hardware including servos, RF module, and camera.",
+      "Managed 20+ member interdisciplinary team to integrate electronics into the rover's physical design, communicating with the mechanical team to engineer hardware around physical requirements.",
+      "Raised $1,500 in additional funding from project sponsors by presenting a technical design report.",
+    ],
+    tags: ["Robotics", "Controls", "Servos", "RF module", "Camera"],
   },
   {
-    title: "UX Redesign Project",
-    type: "Digital Experience",
+    title: "RC Rover Project",
+    type: "Electronics Lead",
     category: "ux",
+    meta: "September 2024 - March 2025 | Irvine, CA",
     summary:
-      "A redesign case study focused on task flow, information architecture, usability findings, and measurable interface improvements.",
-    role: "Role: audit, wireframes, usability testing, high-fidelity UI",
-    tags: ["Figma", "Journey maps", "Wireframes", "Usability"],
+      "Power and control systems for a timed obstacle-course rover competition.",
+    bullets: [
+      "Optimized and integrated rover power and controls systems by developing wiring schematics, calibrating, soldering, and maintaining a network of 10+ electronic components.",
+      "Placed 5th out of 38 teams by maintaining organization and efficiency throughout the design process and fostering a collaborative team environment.",
+      "Presented a technical report on rover design to a panel of 4 engineers, highlighting timeline, design, and budget.",
+    ],
+    tags: ["Wiring schematics", "Power systems", "Controls", "Soldering", "Team leadership"],
   },
   {
-    title: "Engineering Prototype",
-    type: "Buildable Concept",
+    title: "555 Blinker PCB",
+    type: "PCB Design",
     category: "engineering",
+    meta: "March 2025",
     summary:
-      "A technical prototype that shows constraints, material decisions, iteration logs, and how the design moved toward manufacturability.",
-    role: "Role: systems thinking, fabrication, documentation, tradeoff analysis",
-    tags: ["Arduino", "3D print", "Sensors", "Iteration"],
+      "Through-hole PCB for an LED blinker circuit designed in KiCad.",
+    bullets: [
+      "Designed a through-hole PCB for an LED blinker circuit using KiCad's schematic capture and PCB editor.",
+      "Laid out and routed 7 parts including connector, resistors, capacitors, LED, and 555 timer IC using PCB editor.",
+      "Improved heat dissipation and signal integrity by creating ground fills on the front and back PCB layers.",
+    ],
+    tags: ["KiCad", "PCB layout", "555 timer", "Ground fills", "Signal integrity"],
   },
   {
-    title: "Service Design Study",
-    type: "Research + Strategy",
+    title: "Weather Station",
+    type: "IoT Embedded System",
     category: "service",
+    image: "assets/weather-station.png",
+    imageAlt: "Breadboard weather station with ESP32 boards, sensors, battery, and LCD display showing temperature and humidity",
+    meta: "March 2025",
     summary:
-      "A research-led service concept connecting stakeholder needs, journey pain points, opportunity areas, and rollout recommendations.",
-    role: "Role: interviews, synthesis, concept testing, storytelling",
-    tags: ["Interviews", "Synthesis", "Blueprint", "Strategy"],
+      "Outdoor-to-indoor monitoring system for temperature, light, and humidity data.",
+    bullets: [
+      "Constructed an IoT weather monitoring system that transmits outdoor ESP32 temperature, light, and humidity data to an indoor unit for real-time LCD display.",
+      "Implemented wireless data transfer between 2 ESP32 boards using ESP-NOW Wi-Fi and I2C communication protocols.",
+      "Resolved light sensor transmission issues by converting 32-bit sensor data into an 8-bit Wi-Fi packet format for accurate and consistent ESP-NOW display readings.",
+    ],
+    tags: ["ESP32", "ESP-NOW", "I2C", "LCD", "Sensors"],
+  },
+  {
+    title: "Digital Stopwatch",
+    type: "Arduino Firmware",
+    category: "engineering",
+    image: "assets/digital-stopwatch.png",
+    imageAlt: "Breadboard digital stopwatch prototype with ESP32, buttons, buzzer, and red seven-segment display",
+    meta: "March 2025",
+    summary:
+      "Interactive stopwatch with start, pause, reset, and configurable alarm buzzer behavior.",
+    bullets: [
+      "Engineered an interactive stopwatch with functional start and reset buttons plus a configurable alarm buzzer.",
+      "Leveraged interrupts and interrupt handlers in Arduino code to implement start, pause, and reset functionality.",
+      "Achieved millisecond accuracy for displayed time by implementing a third-party timer library.",
+    ],
+    tags: ["Arduino", "Interrupts", "Timer library", "Buzzer", "Firmware"],
+  },
+  {
+    title: "Ipoduino: Arduino Music Player",
+    type: "Embedded Audio",
+    category: "product",
+    meta: "February 2025",
+    summary:
+      "MP3 player with Play/Pause and skip buttons for songs saved to a microSD card.",
+    bullets: [
+      "Created an MP3 player with Play/Pause and skip buttons capable of playing songs saved to a microSD card.",
+      "Integrated the interface between a DFPlayer Mini MP3 module and ESP32 using the UART communication protocol.",
+      "Ensured reliable input detection by configuring the ESP32's internal pull-up resistors for button reading pins.",
+    ],
+    tags: ["ESP32", "DFPlayer Mini", "UART", "microSD", "Pull-up resistors"],
   },
 ];
 
 const skills = [
   {
-    name: "Design Methods",
-    items: ["User interviews", "Personas", "Journey mapping", "Concept testing"],
+    name: "Languages",
+    items: ["Python", "Java", "C", "Verilog"],
   },
   {
-    name: "Prototyping",
-    items: ["Figma", "CAD", "3D printing", "Arduino"],
+    name: "Software",
+    items: ["Altium", "KiCad", "Embedded Linux", "Vivado", "SOLIDWORKS", "Microsoft Office"],
   },
   {
-    name: "Communication",
-    items: ["Design reviews", "Case studies", "Research synthesis", "Pitch decks"],
+    name: "Microcontrollers",
+    items: ["Raspberry Pi", "Arduino Mega", "ESP32"],
   },
   {
-    name: "Execution",
-    items: ["Systems thinking", "Requirements", "Testing plans", "Documentation"],
+    name: "Engineering Strengths",
+    items: ["Robotics", "PCB design", "Wireless communication", "Controls", "Technical reports"],
   },
+];
+
+const experience = [
+  "Collaborated with a 5-person multidisciplinary team to complete clients' environmental site inspection requests by accompanying senior engineers on site visits across Baltimore city and county.",
+  "Prepared industry standard environmental reports for 20+ clients to be reviewed by senior engineers by compiling and analyzing site samples and historical documents to warn clients of past and current hazards.",
+  "Organized the company project database, improving accessibility and record accuracy by adding 200+ entries and meticulously labeling and sorting projects based on inspection type and project status.",
 ];
 
 const projectGrid = document.querySelector("#project-grid");
 const skillGroups = document.querySelector("#skill-groups");
+const experienceList = document.querySelector("#experience-list");
 
 projectGrid.innerHTML = projects
   .map(
     (project) => `
       <article class="project-card">
-        <div class="project-thumb ${project.category}">
+        <div
+          class="project-thumb ${project.category} ${project.image ? "has-image" : ""}"
+          ${project.image ? `style="background-image: url('${project.image}')"` : ""}
+          role="img"
+          aria-label="${project.imageAlt || `${project.title} project visual`}"
+        >
           <span class="project-label">${project.type}</span>
         </div>
         <div class="project-body">
           <h3>${project.title}</h3>
+          <p class="project-meta">${project.meta}</p>
           <p>${project.summary}</p>
-          <p><strong>${project.role}</strong></p>
+          <ul class="detail-list">
+            ${project.bullets.map((bullet) => `<li>${bullet}</li>`).join("")}
+          </ul>
           <div class="tag-row" aria-label="${project.title} skills">
             ${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
           </div>
@@ -90,6 +157,10 @@ skillGroups.innerHTML = skills
       </article>
     `
   )
+  .join("");
+
+experienceList.innerHTML = experience
+  .map((item) => `<article><p>${item}</p></article>`)
   .join("");
 
 document.querySelector("#year").textContent = new Date().getFullYear();
