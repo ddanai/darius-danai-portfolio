@@ -77,6 +77,8 @@ const projects = [
     title: "Ipoduino: Arduino Music Player",
     type: "Embedded Audio",
     category: "product",
+    image: "assets/ipoduino.png",
+    imageAlt: "Breadboard Arduino music player prototype with ESP32, DFPlayer module, buttons, and external speaker",
     meta: "February 2025",
     summary:
       "MP3 player with Play/Pause and skip buttons for songs saved to a microSD card.",
