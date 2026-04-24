@@ -89,6 +89,20 @@ const projects = [
     ],
     tags: ["ESP32", "DFPlayer Mini", "UART", "microSD", "Pull-up resistors"],
   },
+  {
+    title: "Ultrasonic Trash Can",
+    type: "Embedded Automation",
+    category: "service",
+    meta: "December 2025",
+    summary:
+      "Automatically opening trash can powered by an ESP32-based embedded control system.",
+    bullets: [
+      "Designed and created an automatically opening trash can.",
+      "Demonstrated understanding of servo motors, ultrasonic sensors, and ESP32 hardware integration.",
+      "Programmed and debugged an ESP32-based embedded system to autonomously open the trash-can lid.",
+    ],
+    tags: ["ESP32", "Servo motor", "Ultrasonic sensor", "Embedded system", "Debugging"],
+  },
 ];
 
 const skills = [
