@@ -204,6 +204,32 @@
       <a href="#top">Back to top</a>
     </footer>
 
+    <script>
+      (function enableAutoRefresh() {
+        let lastUpdatedAt = 0;
+
+        async function checkForChanges() {
+          try {
+            const response = await fetch("/__reload", { cache: "no-store" });
+            const data = await response.json();
+
+            if (!lastUpdatedAt) {
+              lastUpdatedAt = data.updatedAt;
+              return;
+            }
+
+            if (data.updatedAt > lastUpdatedAt) {
+              window.location.reload();
+            }
+          } catch (error) {
+            console.debug("Auto-refresh check failed.", error);
+          }
+        }
+
+        checkForChanges();
+        window.setInterval(checkForChanges, 1000);
+      })();
+    </script>
     <script src="script.js?v=4"></script>
   </body>
 </html>
