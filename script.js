@@ -14,7 +14,7 @@ const projects = [
     tags: ["Robotics", "Controls", "Servos", "RF module", "Camera"],
   },
   {
-    title: "RC Rover Project",
+    title: "RC & Autonomous Rover Project",
     type: "Electronics Lead",
     category: "ux",
     meta: "September 2024 - March 2025 | Irvine, CA",
