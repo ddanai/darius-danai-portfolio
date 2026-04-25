@@ -3,6 +3,8 @@ const projects = [
     title: "Fire Extinguisher Rover",
     type: "Targeting & Control Systems Lead",
     category: "product",
+    image: "assets/fire-extinguisher-rover.jpg",
+    imageAlt: "Fire extinguisher rover prototype with mounted water turret and PVC chassis",
     meta: "January 2026 - Current | Irvine, CA",
     summary:
       "Robotic rover capable of hitting targets with a water turret from over 30 inches away.",
@@ -17,6 +19,8 @@ const projects = [
     title: "RC & Autonomous Rover Project",
     type: "Electronics Lead",
     category: "ux",
+    image: "assets/rc-autonomous-rover.jpg",
+    imageAlt: "RC and autonomous rover prototype with rounded green shell and front claw attachment",
     meta: "September 2024 - March 2025 | Irvine, CA",
     summary:
       "Power and control systems for a timed obstacle-course rover competition.",
@@ -31,6 +35,8 @@ const projects = [
     title: "555 Blinker PCB",
     type: "PCB Design",
     category: "engineering",
+    image: "assets/555-blinker.png",
+    imageAlt: "3D render of 555 blinker PCB layout with LED, resistors, capacitor, connector, and timer IC",
     meta: "March 2025",
     summary:
       "Through-hole PCB for an LED blinker circuit designed in KiCad.",
@@ -93,6 +99,8 @@ const projects = [
     title: "Ultrasonic Trash Can",
     type: "Embedded Automation",
     category: "service",
+    image: "assets/ultrasonic-trash-can.jpg",
+    imageAlt: "Ultrasonic trash can prototype with ESP32 breadboard, ultrasonic sensor, and servo-actuated lid",
     meta: "December 2025",
     summary:
       "Automatically opening trash can powered by an ESP32-based embedded control system.",
